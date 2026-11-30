@@ -1,7 +1,27 @@
 {
-    "update_time": "2026-11-27 14:21:41",
-    "count": 2,
+    "update_time": "2026-11-30 14:26:39",
+    "count": 12,
     "stocks": [
+        {
+            "code": "5457",
+            "name": "宣德",
+            "market": "上櫃",
+            "industry": "電子零組件業",
+            "close": 30.1,
+            "high": 24.5,
+            "change_percent": 26.74,
+            "osc": 0.595
+        },
+        {
+            "code": "3310",
+            "name": "佳穎",
+            "market": "上櫃",
+            "industry": "電子零組件業",
+            "close": 71.9,
+            "high": 68.6,
+            "change_percent": 13.23,
+            "osc": 0.18
+        },
         {
             "code": "8432",
             "name": "東生華",
@@ -13,6 +33,16 @@
             "osc": 1.338
         },
         {
+            "code": "2597",
+            "name": "潤弘",
+            "market": "上市",
+            "industry": "建材營造業",
+            "close": 192.0,
+            "high": 183.0,
+            "change_percent": 10.03,
+            "osc": 1.728
+        },
+        {
             "code": "6782",
             "name": "視陽",
             "market": "上市",
@@ -21,6 +51,76 @@
             "high": 300.0,
             "change_percent": 8.11,
             "osc": 6.357
+        },
+        {
+            "code": "1477",
+            "name": "聚陽",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 235.0,
+            "high": 230.0,
+            "change_percent": 6.82,
+            "osc": 5.6
+        },
+        {
+            "code": "1341",
+            "name": "富林-KY",
+            "market": "上市",
+            "industry": "塑膠工業",
+            "close": 61.9,
+            "high": 59.0,
+            "change_percent": 5.09,
+            "osc": 0.15
+        },
+        {
+            "code": "4173",
+            "name": "久裕",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 18.4,
+            "high": 18.3,
+            "change_percent": 4.25,
+            "osc": 0.205
+        },
+        {
+            "code": "4106",
+            "name": "雃博",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 25.0,
+            "high": 24.6,
+            "change_percent": 3.73,
+            "osc": -0.03
+        },
+        {
+            "code": "6856",
+            "name": "鑫傳",
+            "market": "上櫃",
+            "industry": "文化創意業",
+            "close": 41.75,
+            "high": 40.65,
+            "change_percent": 3.47,
+            "osc": 0.333
+        },
+        {
+            "code": "5903",
+            "name": "全家",
+            "market": "上櫃",
+            "industry": "居家生活",
+            "close": 189.5,
+            "high": 186.0,
+            "change_percent": 1.88,
+            "osc": 0.451
+        },
+        {
+            "code": "5523",
+            "name": "豐謙",
+            "market": "上櫃",
+            "industry": "建材營造業",
+            "close": 30.5,
+            "high": 30.2,
+            "change_percent": 1.33,
+            "osc": -0.009
         }
     ]
 }

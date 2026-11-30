@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-11-27 14:21:41",
+    "update_time": "2026-11-30 14:26:39",
     "count": 2,
     "stocks": [
         {
@@ -7,26 +7,26 @@
             "name": "聯發國際",
             "market": "上櫃",
             "industry": "觀光餐旅",
-            "close": 68.9,
-            "high": 67.3,
-            "change_percent": 2.38,
-            "osc": 0.6558,
-            "osc_prev": 0.4543,
+            "close": 70.9,
+            "high": 69.0,
+            "change_percent": 2.9,
+            "osc": 0.8709,
+            "osc_prev": 0.6558,
             "month_osc": -2.2899,
             "month_osc_prev": -2.8452
         },
         {
-            "code": "1477",
-            "name": "聚陽",
+            "code": "1468",
+            "name": "昶和",
             "market": "上市",
             "industry": "紡織纖維",
-            "close": 235.0,
-            "high": 233.0,
-            "change_percent": 0.86,
-            "osc": 0.9488,
-            "osc_prev": 0.6097,
-            "month_osc": -8.3802,
-            "month_osc_prev": -10.1053
+            "close": 13.85,
+            "high": 13.8,
+            "change_percent": 0.36,
+            "osc": 0.0425,
+            "osc_prev": 0.0274,
+            "month_osc": 0.1148,
+            "month_osc_prev": 0.1081
         }
     ]
 }
