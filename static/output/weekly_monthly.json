@@ -1,17 +1,7 @@
 {
-    "update_time": "2026-12-01 14:21:41",
-    "count": 11,
+    "update_time": "2026-12-02 14:27:23",
+    "count": 12,
     "stocks": [
-        {
-            "code": "5457",
-            "name": "宣德",
-            "market": "上櫃",
-            "industry": "電子零組件業",
-            "close": 30.1,
-            "high": 24.5,
-            "change_percent": 26.74,
-            "osc": 0.595
-        },
         {
             "code": "2756",
             "name": "聯發國際",
@@ -33,14 +23,34 @@
             "osc": 0.18
         },
         {
-            "code": "1477",
-            "name": "聚陽",
+            "code": "8432",
+            "name": "東生華",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 65.0,
+            "high": 61.8,
+            "change_percent": 10.92,
+            "osc": 1.338
+        },
+        {
+            "code": "2597",
+            "name": "潤弘",
             "market": "上市",
-            "industry": "紡織纖維",
-            "close": 235.0,
-            "high": 230.0,
-            "change_percent": 6.82,
-            "osc": 5.6
+            "industry": "建材營造業",
+            "close": 192.0,
+            "high": 183.0,
+            "change_percent": 10.03,
+            "osc": 1.728
+        },
+        {
+            "code": "6782",
+            "name": "視陽",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 306.5,
+            "high": 300.0,
+            "change_percent": 8.11,
+            "osc": 6.357
         },
         {
             "code": "1341",

@@ -1,45 +1,32 @@
 {
-    "update_time": "2026-12-01 14:21:41",
-    "count": 3,
+    "update_time": "2026-12-02 14:27:23",
+    "count": 2,
     "stocks": [
         {
-            "code": "6782",
-            "name": "視陽",
-            "market": "上市",
-            "industry": "生技醫療業",
-            "close": 327.0,
-            "high": 312.0,
-            "change_percent": 5.48,
-            "osc": 3.4352,
-            "osc_prev": 2.4269,
-            "month_osc": 12.9157,
-            "month_osc_prev": 9.2698
-        },
-        {
-            "code": "2597",
-            "name": "潤弘",
-            "market": "上市",
-            "industry": "建材營造業",
-            "close": 200.0,
-            "high": 193.0,
-            "change_percent": 4.17,
-            "osc": 2.4053,
-            "osc_prev": 2.1991,
-            "month_osc": -0.66,
-            "month_osc_prev": -2.0495
-        },
-        {
-            "code": "8432",
-            "name": "東生華",
+            "code": "5457",
+            "name": "宣德",
             "market": "上櫃",
-            "industry": "生技醫療業",
-            "close": 66.3,
-            "high": 66.0,
-            "change_percent": 1.38,
-            "osc": 0.3597,
-            "osc_prev": 0.2555,
-            "month_osc": 0.8793,
-            "month_osc_prev": 0.0094
+            "industry": "電子零組件業",
+            "close": 32.7,
+            "high": 32.6,
+            "change_percent": 9.92,
+            "osc": 1.1167,
+            "osc_prev": 1.0678,
+            "month_osc": -0.5436,
+            "month_osc_prev": -1.1802
+        },
+        {
+            "code": "1477",
+            "name": "聚陽",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 249.0,
+            "high": 244.0,
+            "change_percent": 2.26,
+            "osc": 2.1344,
+            "osc_prev": 1.6287,
+            "month_osc": -4.7649,
+            "month_osc_prev": -8.3802
         }
     ]
 }
