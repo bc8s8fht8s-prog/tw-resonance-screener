@@ -1,32 +1,32 @@
 {
-    "update_time": "2026-12-02 14:27:23",
+    "update_time": "2026-12-03 14:23:48",
     "count": 2,
     "stocks": [
-        {
-            "code": "5457",
-            "name": "宣德",
-            "market": "上櫃",
-            "industry": "電子零組件業",
-            "close": 32.7,
-            "high": 32.6,
-            "change_percent": 9.92,
-            "osc": 1.1167,
-            "osc_prev": 1.0678,
-            "month_osc": -0.5436,
-            "month_osc_prev": -1.1802
-        },
         {
             "code": "1477",
             "name": "聚陽",
             "market": "上市",
             "industry": "紡織纖維",
-            "close": 249.0,
-            "high": 244.0,
-            "change_percent": 2.26,
-            "osc": 2.1344,
-            "osc_prev": 1.6287,
+            "close": 265.0,
+            "high": 251.0,
+            "change_percent": 6.43,
+            "osc": 3.3021,
+            "osc_prev": 2.1344,
             "month_osc": -4.7649,
             "month_osc_prev": -8.3802
+        },
+        {
+            "code": "1341",
+            "name": "富林-KY",
+            "market": "上市",
+            "industry": "塑膠工業",
+            "close": 63.6,
+            "high": 62.7,
+            "change_percent": 1.44,
+            "osc": 0.505,
+            "osc_prev": 0.4955,
+            "month_osc": 0.2378,
+            "month_osc_prev": -0.0091
         }
     ]
 }
