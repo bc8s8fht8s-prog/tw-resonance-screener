@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-04 12:34:29",
-    "count": 10,
+    "update_time": "2026-12-04 14:20:21",
+    "count": 11,
     "stocks": [
         {
             "code": "6690",
@@ -85,26 +85,13 @@
             "name": "資通",
             "market": "上市",
             "industry": "資訊服務業",
-            "close": 86.4,
+            "close": 87.5,
             "high": 82.2,
-            "change_percent": 5.11,
-            "osc": 1.895,
+            "change_percent": 6.45,
+            "osc": 1.9652,
             "osc_prev": 1.3396,
             "month_osc": 0.5878,
             "month_osc_prev": -0.4523
-        },
-        {
-            "code": "2468",
-            "name": "華經",
-            "market": "上市",
-            "industry": "資訊服務業",
-            "close": 77.9,
-            "high": 75.7,
-            "change_percent": 2.91,
-            "osc": 0.3261,
-            "osc_prev": -0.119,
-            "month_osc": 1.4468,
-            "month_osc_prev": -0.1482
         },
         {
             "code": "8415",
@@ -124,13 +111,39 @@
             "name": "華固",
             "market": "上市",
             "industry": "建材營造業",
-            "close": 98.0,
+            "close": 98.1,
             "high": 96.2,
-            "change_percent": 1.98,
-            "osc": 0.5605,
+            "change_percent": 2.08,
+            "osc": 0.5669,
             "osc_prev": 0.404,
             "month_osc": -2.0173,
             "month_osc_prev": -2.1983
+        },
+        {
+            "code": "6843",
+            "name": "進典",
+            "market": "上櫃",
+            "industry": "電機機械",
+            "close": 41.5,
+            "high": 41.3,
+            "change_percent": 0.97,
+            "osc": 0.143,
+            "osc_prev": 0.1297,
+            "month_osc": -1.397,
+            "month_osc_prev": -1.7878
+        },
+        {
+            "code": "5523",
+            "name": "豐謙",
+            "market": "上櫃",
+            "industry": "建材營造業",
+            "close": 30.7,
+            "high": 30.5,
+            "change_percent": 0.66,
+            "osc": 0.0526,
+            "osc_prev": 0.0441,
+            "month_osc": -0.1024,
+            "month_osc_prev": -0.1133
         }
     ]
 }
