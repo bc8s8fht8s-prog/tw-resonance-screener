@@ -432,19 +432,6 @@
             "month_osc_prev": 0.2717
         },
         {
-            "code": "3162",
-            "name": "精確",
-            "market": "上櫃",
-            "industry": "電機機械",
-            "close": 62.0,
-            "high": 60.8,
-            "change_percent": 1.97,
-            "osc": 1.239,
-            "osc_prev": 0.739,
-            "month_osc": -0.3643,
-            "month_osc_prev": 1.3833
-        },
-        {
             "code": "7777",
             "name": "能率亞洲",
             "market": "上櫃",
@@ -456,6 +443,19 @@
             "osc_prev": 0.5206,
             "month_osc": -0.2875,
             "month_osc_prev": 0.7755
+        },
+        {
+            "code": "3162",
+            "name": "精確",
+            "market": "上櫃",
+            "industry": "電機機械",
+            "close": 62.0,
+            "high": 60.8,
+            "change_percent": 1.97,
+            "osc": 1.239,
+            "osc_prev": 0.739,
+            "month_osc": -0.3643,
+            "month_osc_prev": 1.3833
         },
         {
             "code": "5258",
