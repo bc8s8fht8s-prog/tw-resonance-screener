@@ -3,19 +3,6 @@
     "count": 52,
     "stocks": [
         {
-            "code": "6865",
-            "name": "偉康科技",
-            "market": "上櫃",
-            "industry": "數位雲端",
-            "close": 34.1,
-            "high": 31.0,
-            "change_percent": 10.0,
-            "osc": 0.0051,
-            "osc_prev": -0.3865,
-            "month_osc": -0.3815,
-            "month_osc_prev": -0.7221
-        },
-        {
             "code": "7767",
             "name": "仁大資訊",
             "market": "上櫃",
@@ -27,6 +14,19 @@
             "osc_prev": 1.1192,
             "month_osc": 1.0006,
             "month_osc_prev": -0.0461
+        },
+        {
+            "code": "6865",
+            "name": "偉康科技",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 34.1,
+            "high": 31.0,
+            "change_percent": 10.0,
+            "osc": 0.0051,
+            "osc_prev": -0.3865,
+            "month_osc": -0.3815,
+            "month_osc_prev": -0.7221
         },
         {
             "code": "8466",
@@ -432,19 +432,6 @@
             "month_osc_prev": 0.2717
         },
         {
-            "code": "7777",
-            "name": "能率亞洲",
-            "market": "上櫃",
-            "industry": "其他業",
-            "close": 25.85,
-            "high": 25.75,
-            "change_percent": 1.97,
-            "osc": 0.6409,
-            "osc_prev": 0.5206,
-            "month_osc": -0.2875,
-            "month_osc_prev": 0.7755
-        },
-        {
             "code": "3162",
             "name": "精確",
             "market": "上櫃",
@@ -456,6 +443,19 @@
             "osc_prev": 0.739,
             "month_osc": -0.3643,
             "month_osc_prev": 1.3833
+        },
+        {
+            "code": "7777",
+            "name": "能率亞洲",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 25.85,
+            "high": 25.75,
+            "change_percent": 1.97,
+            "osc": 0.6409,
+            "osc_prev": 0.5206,
+            "month_osc": -0.2875,
+            "month_osc_prev": 0.7755
         },
         {
             "code": "5258",
