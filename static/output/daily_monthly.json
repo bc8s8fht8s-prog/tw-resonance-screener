@@ -1,32 +1,58 @@
 {
-    "update_time": "2026-12-04 14:20:21",
-    "count": 2,
+    "update_time": "2026-12-07 14:25:49",
+    "count": 4,
     "stocks": [
         {
-            "code": "4702",
-            "name": "中美實",
+            "code": "1259",
+            "name": "安心",
             "market": "上櫃",
-            "industry": "居家生活",
-            "close": 9.74,
-            "high": 9.65,
-            "change_percent": 1.14,
-            "osc": 0.0026,
-            "osc_prev": -0.0027,
-            "month_osc": 0.0535,
-            "month_osc_prev": 0.0217
+            "industry": "觀光餐旅",
+            "close": 70.5,
+            "high": 67.5,
+            "change_percent": 7.63,
+            "osc": -0.0541,
+            "osc_prev": -0.2376,
+            "month_osc": 1.4995,
+            "month_osc_prev": 1.1658
         },
         {
-            "code": "1323",
-            "name": "永裕",
+            "code": "2412",
+            "name": "中華電",
             "market": "上市",
-            "industry": "塑膠工業",
-            "close": 22.45,
-            "high": 22.35,
-            "change_percent": 0.9,
-            "osc": 0.024,
-            "osc_prev": 0.0146,
-            "month_osc": 0.647,
-            "month_osc_prev": 0.5784
+            "industry": "通信網路業",
+            "close": 166.0,
+            "high": 163.0,
+            "change_percent": 3.11,
+            "osc": -0.675,
+            "osc_prev": -1.0175,
+            "month_osc": 2.6218,
+            "month_osc_prev": 1.7071
+        },
+        {
+            "code": "6199",
+            "name": "天品",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 176.5,
+            "high": 176.0,
+            "change_percent": 0.57,
+            "osc": -0.8892,
+            "osc_prev": -0.9482,
+            "month_osc": 4.7224,
+            "month_osc_prev": 1.9278
+        },
+        {
+            "code": "6952",
+            "name": "大武山",
+            "market": "上市",
+            "industry": "其他業",
+            "close": 40.4,
+            "high": 40.35,
+            "change_percent": 0.12,
+            "osc": -0.0635,
+            "osc_prev": -0.0766,
+            "month_osc": 0.9136,
+            "month_osc_prev": 0.7032
         }
     ]
 }

@@ -1,7 +1,27 @@
 {
-    "update_time": "2026-12-04 14:20:21",
-    "count": 23,
+    "update_time": "2026-12-07 14:25:49",
+    "count": 28,
     "stocks": [
+        {
+            "code": "2471",
+            "name": "資通",
+            "market": "上市",
+            "industry": "資訊服務業",
+            "close": 87.5,
+            "high": 68.4,
+            "change_percent": 36.72,
+            "osc": 3.167
+        },
+        {
+            "code": "6148",
+            "name": "驊宏資",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 57.6,
+            "high": 54.7,
+            "change_percent": 28.43,
+            "osc": 2.125
+        },
         {
             "code": "6870",
             "name": "騰雲",
@@ -21,6 +41,16 @@
             "high": 160.0,
             "change_percent": 27.99,
             "osc": 12.217
+        },
+        {
+            "code": "1416",
+            "name": "廣豐",
+            "market": "上市",
+            "industry": "其他業",
+            "close": 17.75,
+            "high": 16.05,
+            "change_percent": 26.79,
+            "osc": 0.475
         },
         {
             "code": "2355",
@@ -51,6 +81,16 @@
             "high": 35.95,
             "change_percent": 21.39,
             "osc": 1.859
+        },
+        {
+            "code": "8415",
+            "name": "大國鋼",
+            "market": "上櫃",
+            "industry": "鋼鐵工業",
+            "close": 50.3,
+            "high": 44.4,
+            "change_percent": 18.35,
+            "osc": 1.119
         },
         {
             "code": "3609",
@@ -133,16 +173,6 @@
             "osc": 2.397
         },
         {
-            "code": "2923",
-            "name": "鼎固-KY",
-            "market": "上市",
-            "industry": "建材營造業",
-            "close": 32.9,
-            "high": 31.65,
-            "change_percent": 6.47,
-            "osc": 0.559
-        },
-        {
             "code": "3004",
             "name": "豐達科",
             "market": "上市",
@@ -163,6 +193,16 @@
             "osc": 7.351
         },
         {
+            "code": "2548",
+            "name": "華固",
+            "market": "上市",
+            "industry": "建材營造業",
+            "close": 98.1,
+            "high": 94.3,
+            "change_percent": 4.7,
+            "osc": 0.753
+        },
+        {
             "code": "2597",
             "name": "潤弘",
             "market": "上市",
@@ -181,6 +221,16 @@
             "high": 33.9,
             "change_percent": 3.15,
             "osc": 0.519
+        },
+        {
+            "code": "6843",
+            "name": "進典",
+            "market": "上櫃",
+            "industry": "電機機械",
+            "close": 41.5,
+            "high": 40.65,
+            "change_percent": 3.11,
+            "osc": 0.714
         },
         {
             "code": "1232",
