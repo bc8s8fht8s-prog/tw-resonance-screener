@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-09 14:26:59",
-    "count": 29,
+    "update_time": "2026-12-10 14:23:43",
+    "count": 25,
     "stocks": [
         {
             "code": "2471",
@@ -103,16 +103,6 @@
             "osc": 1.499
         },
         {
-            "code": "2453",
-            "name": "凌群",
-            "market": "上市",
-            "industry": "資訊服務業",
-            "close": 65.5,
-            "high": 59.8,
-            "change_percent": 15.93,
-            "osc": 1.038
-        },
-        {
             "code": "5230",
             "name": "雷笛克光學",
             "market": "上櫃",
@@ -121,26 +111,6 @@
             "high": 32.55,
             "change_percent": 14.85,
             "osc": 0.985
-        },
-        {
-            "code": "3715",
-            "name": "定穎投控",
-            "market": "上市",
-            "industry": "電子零組件業",
-            "close": 160.0,
-            "high": 149.5,
-            "change_percent": 14.7,
-            "osc": 3.534
-        },
-        {
-            "code": "9933",
-            "name": "中鼎",
-            "market": "上市",
-            "industry": "其他業",
-            "close": 61.5,
-            "high": 56.8,
-            "change_percent": 13.68,
-            "osc": 1.528
         },
         {
             "code": "1477",
@@ -193,6 +163,16 @@
             "osc": 0.276
         },
         {
+            "code": "6782",
+            "name": "視陽",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 321.0,
+            "high": 318.0,
+            "change_percent": 4.73,
+            "osc": 7.351
+        },
+        {
             "code": "2548",
             "name": "華固",
             "market": "上市",
@@ -201,16 +181,6 @@
             "high": 94.3,
             "change_percent": 4.7,
             "osc": 0.753
-        },
-        {
-            "code": "2597",
-            "name": "潤弘",
-            "market": "上市",
-            "industry": "建材營造業",
-            "close": 199.0,
-            "high": 198.0,
-            "change_percent": 3.65,
-            "osc": 2.891
         },
         {
             "code": "4148",
@@ -231,16 +201,6 @@
             "high": 40.65,
             "change_percent": 3.11,
             "osc": 0.714
-        },
-        {
-            "code": "1232",
-            "name": "大統益",
-            "market": "上市",
-            "industry": "食品工業",
-            "close": 165.5,
-            "high": 163.5,
-            "change_percent": 2.48,
-            "osc": 0.683
         },
         {
             "code": "1341",
