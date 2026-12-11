@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-11 12:38:43",
-    "count": 3,
+    "update_time": "2026-12-11 14:23:38",
+    "count": 4,
     "stocks": [
         {
             "code": "6590",
@@ -20,10 +20,10 @@
             "name": "浩鼎",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 107.5,
+            "close": 106.0,
             "high": 99.6,
-            "change_percent": 7.93,
-            "osc": 3.213,
+            "change_percent": 6.43,
+            "osc": 3.1173,
             "osc_prev": 2.411,
             "month_osc": 5.0975,
             "month_osc_prev": 2.7979
@@ -40,6 +40,19 @@
             "osc_prev": 0.692,
             "month_osc": 1.1916,
             "month_osc_prev": 0.8809
+        },
+        {
+            "code": "1259",
+            "name": "安心",
+            "market": "上櫃",
+            "industry": "觀光餐旅",
+            "close": 75.0,
+            "high": 74.9,
+            "change_percent": 1.76,
+            "osc": 0.6006,
+            "osc_prev": 0.4742,
+            "month_osc": 1.4995,
+            "month_osc_prev": 1.1658
         }
     ]
 }

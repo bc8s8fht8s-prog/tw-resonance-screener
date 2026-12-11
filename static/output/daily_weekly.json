@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-11 12:38:43",
-    "count": 12,
+    "update_time": "2026-12-11 14:23:38",
+    "count": 15,
     "stocks": [
         {
             "code": "6550",
@@ -20,13 +20,39 @@
             "name": "安普新",
             "market": "上市",
             "industry": "其他電子業",
-            "close": 35.15,
+            "close": 35.3,
             "high": 32.6,
-            "change_percent": 8.99,
-            "osc": 0.1525,
+            "change_percent": 9.46,
+            "osc": 0.1621,
             "osc_prev": -0.1426,
             "month_osc": 1.0056,
             "month_osc_prev": 0.8958
+        },
+        {
+            "code": "4563",
+            "name": "百德",
+            "market": "上櫃",
+            "industry": "電機機械",
+            "close": 56.5,
+            "high": 56.2,
+            "change_percent": 5.81,
+            "osc": 1.2987,
+            "osc_prev": 1.1772,
+            "month_osc": -0.3783,
+            "month_osc_prev": -0.3923
+        },
+        {
+            "code": "1538",
+            "name": "正峰",
+            "market": "上市",
+            "industry": "電機機械",
+            "close": 6.98,
+            "high": 6.61,
+            "change_percent": 5.6,
+            "osc": 0.1235,
+            "osc_prev": 0.0855,
+            "month_osc": -1.5114,
+            "month_osc_prev": -1.601
         },
         {
             "code": "2073",
@@ -42,69 +68,82 @@
             "month_osc_prev": -0.0677
         },
         {
-            "code": "7765",
-            "name": "中華資安",
-            "market": "上市",
-            "industry": "數位雲端",
-            "close": 447.5,
-            "high": 431.5,
-            "change_percent": 3.71,
-            "osc": 11.1547,
-            "osc_prev": 9.8944,
-            "month_osc": 2.9901,
-            "month_osc_prev": -2.8697
-        },
-        {
-            "code": "1786",
-            "name": "科妍",
-            "market": "上市",
-            "industry": "生技醫療業",
-            "close": 43.5,
-            "high": 42.55,
-            "change_percent": 3.33,
-            "osc": 0.189,
-            "osc_prev": 0.0055,
-            "month_osc": -3.8236,
-            "month_osc_prev": -4.1996
-        },
-        {
-            "code": "7799",
-            "name": "禾榮科",
-            "market": "上市",
-            "industry": "生技醫療業",
-            "close": 515.0,
-            "high": 512.0,
-            "change_percent": 2.18,
-            "osc": 9.2776,
-            "osc_prev": 7.5423,
-            "month_osc": -0.8292,
-            "month_osc_prev": -4.2158
-        },
-        {
-            "code": "5258",
-            "name": "虹堡",
-            "market": "上市",
-            "industry": "電腦及週邊設備業",
-            "close": 46.6,
-            "high": 46.5,
-            "change_percent": 1.75,
-            "osc": 1.0069,
-            "osc_prev": 0.9118,
-            "month_osc": -1.1828,
-            "month_osc_prev": -1.2998
+            "code": "6556",
+            "name": "勝品",
+            "market": "上櫃",
+            "industry": "光電業",
+            "close": 64.5,
+            "high": 62.7,
+            "change_percent": 3.53,
+            "osc": 0.2856,
+            "osc_prev": 0.1628,
+            "month_osc": -0.3433,
+            "month_osc_prev": -0.5126
         },
         {
             "code": "6161",
             "name": "捷波",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 49.8,
+            "close": 50.6,
             "high": 49.0,
-            "change_percent": 1.63,
-            "osc": 0.8102,
+            "change_percent": 3.27,
+            "osc": 0.8612,
             "osc_prev": 0.6088,
             "month_osc": -0.0302,
             "month_osc_prev": 0.3494
+        },
+        {
+            "code": "5258",
+            "name": "虹堡",
+            "market": "上市",
+            "industry": "電腦及週邊設備業",
+            "close": 47.2,
+            "high": 46.5,
+            "change_percent": 3.06,
+            "osc": 1.0452,
+            "osc_prev": 0.9118,
+            "month_osc": -1.1828,
+            "month_osc_prev": -1.2998
+        },
+        {
+            "code": "6865",
+            "name": "偉康科技",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 46.5,
+            "high": 46.0,
+            "change_percent": 2.42,
+            "osc": 1.8546,
+            "osc_prev": 1.7141,
+            "month_osc": -0.3815,
+            "month_osc_prev": -0.7221
+        },
+        {
+            "code": "8905",
+            "name": "裕國",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 37.4,
+            "high": 36.8,
+            "change_percent": 1.63,
+            "osc": 0.0334,
+            "osc_prev": -0.0085,
+            "month_osc": -0.0621,
+            "month_osc_prev": -0.1245
+        },
+        {
+            "code": "1786",
+            "name": "科妍",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 42.7,
+            "high": 42.55,
+            "change_percent": 1.43,
+            "osc": 0.138,
+            "osc_prev": 0.0055,
+            "month_osc": -3.8236,
+            "month_osc_prev": -4.1996
         },
         {
             "code": "3646",
@@ -118,19 +157,6 @@
             "osc_prev": 0.0224,
             "month_osc": -0.0936,
             "month_osc_prev": -0.1237
-        },
-        {
-            "code": "6556",
-            "name": "勝品",
-            "market": "上櫃",
-            "industry": "光電業",
-            "close": 63.0,
-            "high": 62.7,
-            "change_percent": 1.12,
-            "osc": 0.1899,
-            "osc_prev": 0.1628,
-            "month_osc": -0.3433,
-            "month_osc_prev": -0.5126
         },
         {
             "code": "1584",
@@ -157,6 +183,19 @@
             "osc_prev": 0.0536,
             "month_osc": -0.23,
             "month_osc_prev": -0.2594
+        },
+        {
+            "code": "8401",
+            "name": "白紗科",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 21.95,
+            "high": 21.85,
+            "change_percent": 0.46,
+            "osc": 0.0717,
+            "osc_prev": 0.0595,
+            "month_osc": -0.8529,
+            "month_osc_prev": -0.8888
         }
     ]
 }

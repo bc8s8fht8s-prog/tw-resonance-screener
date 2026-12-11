@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-11 12:38:43",
-    "count": 5,
+    "update_time": "2026-12-11 14:23:38",
+    "count": 3,
     "stocks": [
         {
             "code": "3285",
@@ -20,39 +20,13 @@
             "name": "和泰車",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 543.0,
+            "close": 540.0,
             "high": 535.0,
-            "change_percent": 2.45,
-            "osc": 0.8038,
+            "change_percent": 1.89,
+            "osc": 0.6123,
             "osc_prev": -0.8329,
             "month_osc": 3.9066,
             "month_osc_prev": 0.1186
-        },
-        {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "上市",
-            "industry": "紡織纖維",
-            "close": 396.5,
-            "high": 395.0,
-            "change_percent": 1.93,
-            "osc": -0.1424,
-            "osc_prev": -0.5421,
-            "month_osc": -0.6789,
-            "month_osc_prev": -6.7342
-        },
-        {
-            "code": "9935",
-            "name": "慶豐富",
-            "market": "上市",
-            "industry": "居家生活",
-            "close": 20.5,
-            "high": 20.4,
-            "change_percent": 1.74,
-            "osc": 0.0053,
-            "osc_prev": -0.015,
-            "month_osc": -0.0647,
-            "month_osc_prev": -0.2307
         },
         {
             "code": "6856",
