@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-15 14:24:43",
-    "count": 40,
+    "update_time": "2026-12-16 14:25:42",
+    "count": 41,
     "stocks": [
         {
             "code": "6590",
@@ -101,6 +101,26 @@
             "high": 19.15,
             "change_percent": 24.8,
             "osc": -0.029
+        },
+        {
+            "code": "4198",
+            "name": "欣大健康",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 59.6,
+            "high": 48.8,
+            "change_percent": 22.26,
+            "osc": 0.617
+        },
+        {
+            "code": "6550",
+            "name": "北極星藥業-KY",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 14.6,
+            "high": 14.3,
+            "change_percent": 21.16,
+            "osc": 0.592
         },
         {
             "code": "8272",
@@ -273,16 +293,6 @@
             "osc": 0.372
         },
         {
-            "code": "5523",
-            "name": "豐謙",
-            "market": "上櫃",
-            "industry": "建材營造業",
-            "close": 32.95,
-            "high": 30.7,
-            "change_percent": 7.33,
-            "osc": 0.182
-        },
-        {
             "code": "8928",
             "name": "鉅明",
             "market": "上櫃",
@@ -303,14 +313,14 @@
             "osc": 0.032
         },
         {
-            "code": "1232",
-            "name": "大統益",
-            "market": "上市",
-            "industry": "食品工業",
-            "close": 176.0,
-            "high": 166.5,
-            "change_percent": 6.34,
-            "osc": 1.427
+            "code": "6690",
+            "name": "安碁資訊",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 298.0,
+            "high": 280.5,
+            "change_percent": 6.24,
+            "osc": 11.331
         },
         {
             "code": "2073",
