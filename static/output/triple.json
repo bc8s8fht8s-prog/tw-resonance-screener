@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-18 12:31:29",
+    "update_time": "2026-12-18 14:21:15",
     "count": 10,
     "stocks": [
         {
@@ -55,27 +55,27 @@
             "month_osc_prev": -5.527
         },
         {
-            "code": "4174",
-            "name": "浩鼎",
+            "code": "6590",
+            "name": "普鴻",
             "market": "上櫃",
-            "industry": "生技醫療業",
-            "close": 119.0,
-            "high": 115.5,
-            "change_percent": 7.21,
-            "osc": 2.9145,
-            "osc_prev": 2.7867,
-            "month_osc": 5.0975,
-            "month_osc_prev": 2.7979
+            "industry": "資訊服務業",
+            "close": 204.0,
+            "high": 195.0,
+            "change_percent": 9.09,
+            "osc": 7.9916,
+            "osc_prev": 7.6684,
+            "month_osc": 1.8961,
+            "month_osc_prev": 0.74
         },
         {
             "code": "2548",
             "name": "華固",
             "market": "上市",
             "industry": "建材營造業",
-            "close": 108.0,
+            "close": 106.5,
             "high": 101.5,
-            "change_percent": 6.93,
-            "osc": 0.7748,
+            "change_percent": 5.45,
+            "osc": 0.6791,
             "osc_prev": 0.3665,
             "month_osc": -2.0173,
             "month_osc_prev": -2.1983
@@ -98,39 +98,39 @@
             "name": "北極星藥業-KY",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 17.7,
+            "close": 17.75,
             "high": 17.35,
-            "change_percent": 2.02,
-            "osc": 0.7368,
+            "change_percent": 2.31,
+            "osc": 0.74,
             "osc_prev": 0.71,
             "month_osc": -1.151,
             "month_osc_prev": -1.3831
-        },
-        {
-            "code": "1264",
-            "name": "德麥",
-            "market": "上櫃",
-            "industry": "食品工業",
-            "close": 251.0,
-            "high": 250.5,
-            "change_percent": 0.4,
-            "osc": 0.6056,
-            "osc_prev": 0.5949,
-            "month_osc": -4.9641,
-            "month_osc_prev": -5.577
         },
         {
             "code": "6670",
             "name": "復盛應用",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 289.0,
+            "close": 292.0,
             "high": 288.0,
-            "change_percent": 0.35,
-            "osc": 1.3299,
+            "change_percent": 1.39,
+            "osc": 1.5214,
             "osc_prev": 1.0995,
             "month_osc": -1.3725,
             "month_osc_prev": -1.8645
+        },
+        {
+            "code": "1477",
+            "name": "聚陽",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 300.0,
+            "high": 298.5,
+            "change_percent": 0.84,
+            "osc": 3.1722,
+            "osc_prev": 2.5366,
+            "month_osc": -4.7649,
+            "month_osc_prev": -8.3802
         }
     ]
 }

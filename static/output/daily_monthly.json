@@ -1,32 +1,19 @@
 {
-    "update_time": "2026-12-18 12:31:29",
-    "count": 2,
+    "update_time": "2026-12-18 14:21:15",
+    "count": 1,
     "stocks": [
         {
             "code": "6782",
             "name": "視陽",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 350.5,
+            "close": 346.5,
             "high": 342.5,
-            "change_percent": 3.09,
-            "osc": 0.5346,
+            "change_percent": 1.91,
+            "osc": 0.2793,
             "osc_prev": 0.1197,
             "month_osc": 12.9157,
             "month_osc_prev": 9.2698
-        },
-        {
-            "code": "6199",
-            "name": "天品",
-            "market": "上櫃",
-            "industry": "其他業",
-            "close": 186.5,
-            "high": 184.5,
-            "change_percent": 1.36,
-            "osc": -0.2133,
-            "osc_prev": -0.328,
-            "month_osc": 4.7224,
-            "month_osc_prev": 1.9278
         }
     ]
 }
