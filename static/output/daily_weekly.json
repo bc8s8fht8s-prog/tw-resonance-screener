@@ -16,19 +16,6 @@
             "month_osc_prev": -15.8247
         },
         {
-            "code": "4534",
-            "name": "慶騰",
-            "market": "上櫃",
-            "industry": "電機機械",
-            "close": 26.95,
-            "high": 24.9,
-            "change_percent": 10.0,
-            "osc": 0.691,
-            "osc_prev": 0.5253,
-            "month_osc": -0.4527,
-            "month_osc_prev": 0.6945
-        },
-        {
             "code": "4430",
             "name": "耀億",
             "market": "上櫃",
@@ -40,6 +27,19 @@
             "osc_prev": 0.1632,
             "month_osc": 0.3377,
             "month_osc_prev": 0.2576
+        },
+        {
+            "code": "4534",
+            "name": "慶騰",
+            "market": "上櫃",
+            "industry": "電機機械",
+            "close": 26.95,
+            "high": 24.9,
+            "change_percent": 10.0,
+            "osc": 0.691,
+            "osc_prev": 0.5253,
+            "month_osc": -0.4527,
+            "month_osc_prev": 0.6945
         },
         {
             "code": "3147",
