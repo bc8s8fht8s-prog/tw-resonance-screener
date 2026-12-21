@@ -1,19 +1,45 @@
 {
-    "update_time": "2026-12-18 19:21:26",
-    "count": 1,
+    "update_time": "2026-12-21 14:20:29",
+    "count": 3,
     "stocks": [
         {
-            "code": "6782",
-            "name": "視陽",
+            "code": "1232",
+            "name": "大統益",
             "market": "上市",
-            "industry": "生技醫療業",
-            "close": 346.5,
-            "high": 342.5,
+            "industry": "食品工業",
+            "close": 181.0,
+            "high": 180.0,
+            "change_percent": 2.55,
+            "osc": 1.2398,
+            "osc_prev": 1.1027,
+            "month_osc": 1.1916,
+            "month_osc_prev": 0.8809
+        },
+        {
+            "code": "6199",
+            "name": "天品",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 187.0,
+            "high": 186.5,
             "change_percent": 1.91,
-            "osc": 0.2793,
-            "osc_prev": 0.1197,
-            "month_osc": 12.9157,
-            "month_osc_prev": 9.2698
+            "osc": -0.2624,
+            "osc_prev": -0.4048,
+            "month_osc": 4.7224,
+            "month_osc_prev": 1.9278
+        },
+        {
+            "code": "1341",
+            "name": "富林-KY",
+            "market": "上市",
+            "industry": "塑膠工業",
+            "close": 63.9,
+            "high": 63.5,
+            "change_percent": 0.63,
+            "osc": -0.0264,
+            "osc_prev": -0.0382,
+            "month_osc": 0.2378,
+            "month_osc_prev": -0.0091
         }
     ]
 }

@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-18 19:21:26",
-    "count": 38,
+    "update_time": "2026-12-21 14:20:29",
+    "count": 42,
     "stocks": [
         {
             "code": "6241",
@@ -63,6 +63,16 @@
             "osc": 1.525
         },
         {
+            "code": "4571",
+            "name": "鈞興-KY",
+            "market": "上市",
+            "industry": "電機機械",
+            "close": 201.0,
+            "high": 181.0,
+            "change_percent": 21.82,
+            "osc": 4.383
+        },
+        {
             "code": "3661",
             "name": "世芯-KY",
             "market": "上市",
@@ -71,6 +81,26 @@
             "high": 4305.0,
             "change_percent": 21.78,
             "osc": 68.013
+        },
+        {
+            "code": "6550",
+            "name": "北極星藥業-KY",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 17.75,
+            "high": 14.6,
+            "change_percent": 21.58,
+            "osc": 0.974
+        },
+        {
+            "code": "5258",
+            "name": "虹堡",
+            "market": "上市",
+            "industry": "電腦及週邊設備業",
+            "close": 56.9,
+            "high": 47.45,
+            "change_percent": 20.55,
+            "osc": 1.505
         },
         {
             "code": "6874",
@@ -193,6 +223,16 @@
             "osc": 1.31
         },
         {
+            "code": "1477",
+            "name": "聚陽",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 300.0,
+            "high": 283.5,
+            "change_percent": 12.15,
+            "osc": 11.361
+        },
+        {
             "code": "3529",
             "name": "力旺",
             "market": "上櫃",
@@ -201,16 +241,6 @@
             "high": 3250.0,
             "change_percent": 12.12,
             "osc": 75.483
-        },
-        {
-            "code": "6690",
-            "name": "安碁資訊",
-            "market": "上櫃",
-            "industry": "數位雲端",
-            "close": 333.0,
-            "high": 326.0,
-            "change_percent": 11.74,
-            "osc": 15.362
         },
         {
             "code": "7714",
@@ -263,14 +293,24 @@
             "osc": 7.603
         },
         {
-            "code": "6865",
-            "name": "偉康科技",
+            "code": "2548",
+            "name": "華固",
+            "market": "上市",
+            "industry": "建材營造業",
+            "close": 106.5,
+            "high": 101.0,
+            "change_percent": 7.36,
+            "osc": 1.74
+        },
+        {
+            "code": "6881",
+            "name": "潤德",
             "market": "上櫃",
-            "industry": "數位雲端",
-            "close": 49.75,
-            "high": 47.5,
-            "change_percent": 6.99,
-            "osc": 2.549
+            "industry": "其他業",
+            "close": 228.5,
+            "high": 219.0,
+            "change_percent": 6.53,
+            "osc": 2.005
         },
         {
             "code": "6752",
@@ -313,6 +353,16 @@
             "osc": 1.303
         },
         {
+            "code": "6670",
+            "name": "復盛應用",
+            "market": "上市",
+            "industry": "運動休閒",
+            "close": 292.0,
+            "high": 284.0,
+            "change_percent": 5.04,
+            "osc": 1.976
+        },
+        {
             "code": "4105",
             "name": "東洋",
             "market": "上櫃",
@@ -351,16 +401,6 @@
             "high": 170.0,
             "change_percent": 2.37,
             "osc": 1.758
-        },
-        {
-            "code": "1264",
-            "name": "德麥",
-            "market": "上櫃",
-            "industry": "食品工業",
-            "close": 250.5,
-            "high": 246.0,
-            "change_percent": 2.24,
-            "osc": 1.46
         },
         {
             "code": "6875",
