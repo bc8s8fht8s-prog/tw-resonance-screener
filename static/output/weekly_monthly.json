@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-22 14:26:21",
-    "count": 40,
+    "update_time": "2026-12-23 14:20:45",
+    "count": 37,
     "stocks": [
         {
             "code": "6241",
@@ -11,6 +11,16 @@
             "high": 17.4,
             "change_percent": 58.05,
             "osc": 0.65
+        },
+        {
+            "code": "2939",
+            "name": "永邑-KY",
+            "market": "上市",
+            "industry": "貿易百貨業",
+            "close": 30.85,
+            "high": 24.5,
+            "change_percent": 38.96,
+            "osc": 0.601
         },
         {
             "code": "6416",
@@ -73,16 +83,6 @@
             "osc": 68.013
         },
         {
-            "code": "6550",
-            "name": "北極星藥業-KY",
-            "market": "上市",
-            "industry": "生技醫療業",
-            "close": 17.75,
-            "high": 14.6,
-            "change_percent": 21.58,
-            "osc": 0.974
-        },
-        {
             "code": "5258",
             "name": "虹堡",
             "market": "上市",
@@ -101,6 +101,16 @@
             "high": 80.9,
             "change_percent": 20.42,
             "osc": 0.91
+        },
+        {
+            "code": "6590",
+            "name": "普鴻",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 204.0,
+            "high": 169.5,
+            "change_percent": 20.35,
+            "osc": 12.707
         },
         {
             "code": "5490",
@@ -141,16 +151,6 @@
             "high": 17.4,
             "change_percent": 18.75,
             "osc": 0.281
-        },
-        {
-            "code": "5203",
-            "name": "訊連",
-            "market": "上市",
-            "industry": "資訊服務業",
-            "close": 66.5,
-            "high": 66.0,
-            "change_percent": 16.26,
-            "osc": 1.232
         },
         {
             "code": "6423",
@@ -273,26 +273,6 @@
             "osc": 0.203
         },
         {
-            "code": "2548",
-            "name": "華固",
-            "market": "上市",
-            "industry": "建材營造業",
-            "close": 106.5,
-            "high": 101.0,
-            "change_percent": 7.36,
-            "osc": 1.74
-        },
-        {
-            "code": "6881",
-            "name": "潤德",
-            "market": "上櫃",
-            "industry": "其他業",
-            "close": 228.5,
-            "high": 219.0,
-            "change_percent": 6.53,
-            "osc": 2.005
-        },
-        {
             "code": "6752",
             "name": "叡揚",
             "market": "上櫃",
@@ -341,16 +321,6 @@
             "high": 284.0,
             "change_percent": 5.04,
             "osc": 1.976
-        },
-        {
-            "code": "4105",
-            "name": "東洋",
-            "market": "上櫃",
-            "industry": "生技醫療業",
-            "close": 88.7,
-            "high": 85.4,
-            "change_percent": 4.97,
-            "osc": 0.739
         },
         {
             "code": "3130",
