@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-24 14:21:21",
+    "update_time": "2026-12-25 12:34:26",
     "count": 31,
     "stocks": [
         {
@@ -16,19 +16,6 @@
             "month_osc_prev": 2.2201
         },
         {
-            "code": "5212",
-            "name": "凌網",
-            "market": "上櫃",
-            "industry": "資訊服務業",
-            "close": 85.1,
-            "high": 77.4,
-            "change_percent": 9.95,
-            "osc": 3.4306,
-            "osc_prev": 2.652,
-            "month_osc": -0.1649,
-            "month_osc_prev": -0.2427
-        },
-        {
             "code": "3664",
             "name": "安瑞-KY",
             "market": "上櫃",
@@ -40,6 +27,19 @@
             "osc_prev": 0.1374,
             "month_osc": -0.4921,
             "month_osc_prev": -0.6246
+        },
+        {
+            "code": "5212",
+            "name": "凌網",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 85.1,
+            "high": 77.4,
+            "change_percent": 9.95,
+            "osc": 3.4306,
+            "osc_prev": 2.652,
+            "month_osc": -0.1649,
+            "month_osc_prev": -0.2427
         },
         {
             "code": "6997",
@@ -263,19 +263,6 @@
             "month_osc_prev": -0.3349
         },
         {
-            "code": "7765",
-            "name": "中華資安",
-            "market": "上市",
-            "industry": "數位雲端",
-            "close": 688.0,
-            "high": 675.0,
-            "change_percent": 1.93,
-            "osc": 24.5995,
-            "osc_prev": 22.6409,
-            "month_osc": 2.9901,
-            "month_osc_prev": -2.8697
-        },
-        {
             "code": "6482",
             "name": "弘煜科",
             "market": "上櫃",
@@ -287,6 +274,19 @@
             "osc_prev": 0.1339,
             "month_osc": -2.126,
             "month_osc_prev": -2.1928
+        },
+        {
+            "code": "7765",
+            "name": "中華資安",
+            "market": "上市",
+            "industry": "數位雲端",
+            "close": 688.0,
+            "high": 675.0,
+            "change_percent": 1.93,
+            "osc": 24.5995,
+            "osc_prev": 22.6409,
+            "month_osc": 2.9901,
+            "month_osc_prev": -2.8697
         },
         {
             "code": "8467",

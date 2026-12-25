@@ -1,7 +1,7 @@
 {
-    "update_time": "2026-12-24 14:21:21",
+    "update_time": "2026-12-25 12:34:26",
     "scan_count": 1925,
-    "count": 80,
+    "count": 79,
     "stocks": [
         {
             "code": "1259",
@@ -249,19 +249,6 @@
             "osc_prev": 0.0732,
             "month_osc": -0.3814,
             "month_osc_prev": -0.4302
-        },
-        {
-            "code": "2926",
-            "name": "誠品生活",
-            "market": "上櫃",
-            "industry": "文化創意業",
-            "close": 31.0,
-            "high": 30.0,
-            "change_percent": 3.33,
-            "osc": 0.3322,
-            "osc_prev": 0.2913,
-            "month_osc": -0.4318,
-            "month_osc_prev": -0.4516
         },
         {
             "code": "2949",
