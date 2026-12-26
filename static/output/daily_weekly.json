@@ -16,19 +16,6 @@
             "month_osc_prev": 2.2201
         },
         {
-            "code": "3664",
-            "name": "安瑞-KY",
-            "market": "上櫃",
-            "industry": "通信網路業",
-            "close": 8.51,
-            "high": 7.74,
-            "change_percent": 9.95,
-            "osc": 0.239,
-            "osc_prev": 0.1374,
-            "month_osc": -0.4921,
-            "month_osc_prev": -0.6246
-        },
-        {
             "code": "5212",
             "name": "凌網",
             "market": "上櫃",
@@ -40,6 +27,19 @@
             "osc_prev": 2.652,
             "month_osc": -0.1649,
             "month_osc_prev": -0.2427
+        },
+        {
+            "code": "3664",
+            "name": "安瑞-KY",
+            "market": "上櫃",
+            "industry": "通信網路業",
+            "close": 8.51,
+            "high": 7.74,
+            "change_percent": 9.95,
+            "osc": 0.239,
+            "osc_prev": 0.1374,
+            "month_osc": -0.4921,
+            "month_osc_prev": -0.6246
         },
         {
             "code": "6997",
@@ -55,19 +55,6 @@
             "month_osc_prev": -1.2816
         },
         {
-            "code": "6884",
-            "name": "海柏特",
-            "market": "上櫃",
-            "industry": "資訊服務業",
-            "close": 38.3,
-            "high": 34.85,
-            "change_percent": 9.9,
-            "osc": 0.6818,
-            "osc_prev": 0.3671,
-            "month_osc": -1.0806,
-            "month_osc_prev": -1.3642
-        },
-        {
             "code": "4160",
             "name": "訊聯基因",
             "market": "上櫃",
@@ -79,6 +66,19 @@
             "osc_prev": 0.3226,
             "month_osc": -1.6559,
             "month_osc_prev": -1.6887
+        },
+        {
+            "code": "6884",
+            "name": "海柏特",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 38.3,
+            "high": 34.85,
+            "change_percent": 9.9,
+            "osc": 0.6818,
+            "osc_prev": 0.3671,
+            "month_osc": -1.0806,
+            "month_osc_prev": -1.3642
         },
         {
             "code": "4534",
@@ -263,19 +263,6 @@
             "month_osc_prev": -0.3349
         },
         {
-            "code": "6482",
-            "name": "弘煜科",
-            "market": "上櫃",
-            "industry": "文化創意業",
-            "close": 21.1,
-            "high": 20.7,
-            "change_percent": 1.93,
-            "osc": 0.1806,
-            "osc_prev": 0.1339,
-            "month_osc": -2.126,
-            "month_osc_prev": -2.1928
-        },
-        {
             "code": "7765",
             "name": "中華資安",
             "market": "上市",
@@ -287,6 +274,19 @@
             "osc_prev": 22.6409,
             "month_osc": 2.9901,
             "month_osc_prev": -2.8697
+        },
+        {
+            "code": "6482",
+            "name": "弘煜科",
+            "market": "上櫃",
+            "industry": "文化創意業",
+            "close": 21.1,
+            "high": 20.7,
+            "change_percent": 1.93,
+            "osc": 0.1806,
+            "osc_prev": 0.1339,
+            "month_osc": -2.126,
+            "month_osc_prev": -2.1928
         },
         {
             "code": "8467",
