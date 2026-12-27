@@ -16,19 +16,6 @@
             "month_osc_prev": 2.2201
         },
         {
-            "code": "5212",
-            "name": "凌網",
-            "market": "上櫃",
-            "industry": "資訊服務業",
-            "close": 85.1,
-            "high": 77.4,
-            "change_percent": 9.95,
-            "osc": 3.4306,
-            "osc_prev": 2.652,
-            "month_osc": -0.1649,
-            "month_osc_prev": -0.2427
-        },
-        {
             "code": "3664",
             "name": "安瑞-KY",
             "market": "上櫃",
@@ -40,6 +27,19 @@
             "osc_prev": 0.1374,
             "month_osc": -0.4921,
             "month_osc_prev": -0.6246
+        },
+        {
+            "code": "5212",
+            "name": "凌網",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 85.1,
+            "high": 77.4,
+            "change_percent": 9.95,
+            "osc": 3.4306,
+            "osc_prev": 2.652,
+            "month_osc": -0.1649,
+            "month_osc_prev": -0.2427
         },
         {
             "code": "6997",
