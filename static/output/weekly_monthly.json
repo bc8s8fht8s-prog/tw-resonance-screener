@@ -1,7 +1,27 @@
 {
-    "update_time": "2026-12-25 14:29:11",
-    "count": 20,
+    "update_time": "2026-12-28 14:24:26",
+    "count": 24,
     "stocks": [
+        {
+            "code": "6865",
+            "name": "偉康科技",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 72.7,
+            "high": 51.4,
+            "change_percent": 46.13,
+            "osc": 4.285
+        },
+        {
+            "code": "8272",
+            "name": "全景軟體",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 238.5,
+            "high": 166.0,
+            "change_percent": 43.67,
+            "osc": 15.157
+        },
         {
             "code": "7714",
             "name": "創泓科技",
@@ -53,6 +73,16 @@
             "osc": 5.06
         },
         {
+            "code": "3158",
+            "name": "嘉實",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 101.0,
+            "high": 90.4,
+            "change_percent": 12.85,
+            "osc": 1.724
+        },
+        {
             "code": "6416",
             "name": "瑞祺電通",
             "market": "上市",
@@ -71,6 +101,16 @@
             "high": 110.5,
             "change_percent": 11.74,
             "osc": 3.695
+        },
+        {
+            "code": "2548",
+            "name": "華固",
+            "market": "上市",
+            "industry": "建材營造業",
+            "close": 116.0,
+            "high": 111.0,
+            "change_percent": 8.92,
+            "osc": 2.683
         },
         {
             "code": "6550",
