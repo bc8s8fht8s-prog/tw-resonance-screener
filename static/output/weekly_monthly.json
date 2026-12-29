@@ -1,6 +1,6 @@
 {
-    "update_time": "2026-12-28 14:24:26",
-    "count": 24,
+    "update_time": "2026-12-29 14:23:33",
+    "count": 26,
     "stocks": [
         {
             "code": "6865",
@@ -21,6 +21,26 @@
             "high": 166.0,
             "change_percent": 43.67,
             "osc": 15.157
+        },
+        {
+            "code": "4198",
+            "name": "欣大健康",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 118.0,
+            "high": 84.2,
+            "change_percent": 40.14,
+            "osc": 5.838
+        },
+        {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 160.0,
+            "high": 126.5,
+            "change_percent": 39.74,
+            "osc": 10.861
         },
         {
             "code": "7714",
