@@ -1,5 +1,5 @@
 {
-    "update_time": "2027-01-01 12:35:26",
+    "update_time": "2027-01-01 14:20:39",
     "count": 29,
     "stocks": [
         {
@@ -68,19 +68,6 @@
             "month_osc_prev": -1.3642
         },
         {
-            "code": "6865",
-            "name": "偉康科技",
-            "market": "上櫃",
-            "industry": "數位雲端",
-            "close": 76.6,
-            "high": 69.7,
-            "change_percent": 9.9,
-            "osc": 2.143,
-            "osc_prev": 1.9231,
-            "month_osc": -0.3815,
-            "month_osc_prev": -0.7221
-        },
-        {
             "code": "6690",
             "name": "安碁資訊",
             "market": "上櫃",
@@ -92,6 +79,19 @@
             "osc_prev": 2.4924,
             "month_osc": 2.9041,
             "month_osc_prev": 0.8357
+        },
+        {
+            "code": "6865",
+            "name": "偉康科技",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 76.6,
+            "high": 69.7,
+            "change_percent": 9.9,
+            "osc": 2.143,
+            "osc_prev": 1.9231,
+            "month_osc": -0.3815,
+            "month_osc_prev": -0.7221
         },
         {
             "code": "2480",
