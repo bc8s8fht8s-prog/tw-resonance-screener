@@ -1,7 +1,7 @@
 {
-    "update_time": "2026-12-31 14:24:33",
+    "update_time": "2027-01-01 12:35:26",
     "scan_count": 1925,
-    "count": 167,
+    "count": 164,
     "stocks": [
         {
             "code": "1216",
@@ -979,19 +979,6 @@
             "month_osc_prev": -0.2594
         },
         {
-            "code": "4420",
-            "name": "光明",
-            "market": "上櫃",
-            "industry": "紡織纖維",
-            "close": 32.45,
-            "high": 32.4,
-            "change_percent": 0.15,
-            "osc": 0.0241,
-            "osc_prev": 0.0125,
-            "month_osc": -1.8193,
-            "month_osc_prev": -1.9403
-        },
-        {
             "code": "4430",
             "name": "耀億",
             "market": "上櫃",
@@ -1068,19 +1055,6 @@
             "osc_prev": -2.472,
             "month_osc": -53.3205,
             "month_osc_prev": -53.3893
-        },
-        {
-            "code": "4609",
-            "name": "唐鋒",
-            "market": "上櫃",
-            "industry": "居家生活",
-            "close": 3.7,
-            "high": 3.61,
-            "change_percent": 5.41,
-            "osc": -0.0046,
-            "osc_prev": -0.0139,
-            "month_osc": -0.1572,
-            "month_osc_prev": -0.1589
         },
         {
             "code": "4702",
@@ -1549,19 +1523,6 @@
             "osc_prev": 0.0517,
             "month_osc": -0.6099,
             "month_osc_prev": -0.731
-        },
-        {
-            "code": "6482",
-            "name": "弘煜科",
-            "market": "上櫃",
-            "industry": "文化創意業",
-            "close": 21.65,
-            "high": 21.5,
-            "change_percent": 0.93,
-            "osc": 0.2592,
-            "osc_prev": 0.2359,
-            "month_osc": -2.126,
-            "month_osc_prev": -2.1928
         },
         {
             "code": "6516",

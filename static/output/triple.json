@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-31 14:24:33",
+    "update_time": "2027-01-01 12:35:26",
     "count": 29,
     "stocks": [
         {
@@ -29,19 +29,6 @@
             "month_osc_prev": -0.6246
         },
         {
-            "code": "8099",
-            "name": "大世科",
-            "market": "上櫃",
-            "industry": "資訊服務業",
-            "close": 232.0,
-            "high": 215.0,
-            "change_percent": 9.95,
-            "osc": 2.348,
-            "osc_prev": -0.297,
-            "month_osc": 6.8564,
-            "month_osc_prev": 1.5808
-        },
-        {
             "code": "2471",
             "name": "資通",
             "market": "上市",
@@ -53,6 +40,19 @@
             "osc_prev": -0.4677,
             "month_osc": 0.5878,
             "month_osc_prev": -0.4523
+        },
+        {
+            "code": "8099",
+            "name": "大世科",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 232.0,
+            "high": 215.0,
+            "change_percent": 9.95,
+            "osc": 2.348,
+            "osc_prev": -0.297,
+            "month_osc": 6.8564,
+            "month_osc_prev": 1.5808
         },
         {
             "code": "6884",
