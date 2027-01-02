@@ -42,19 +42,6 @@
             "month_osc_prev": -0.4523
         },
         {
-            "code": "8099",
-            "name": "大世科",
-            "market": "上櫃",
-            "industry": "資訊服務業",
-            "close": 232.0,
-            "high": 215.0,
-            "change_percent": 9.95,
-            "osc": 2.348,
-            "osc_prev": -0.297,
-            "month_osc": 6.8564,
-            "month_osc_prev": 1.5808
-        },
-        {
             "code": "6884",
             "name": "海柏特",
             "market": "上櫃",
@@ -66,6 +53,19 @@
             "osc_prev": 0.8754,
             "month_osc": -1.0806,
             "month_osc_prev": -1.3642
+        },
+        {
+            "code": "8099",
+            "name": "大世科",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 232.0,
+            "high": 215.0,
+            "change_percent": 9.95,
+            "osc": 2.348,
+            "osc_prev": -0.297,
+            "month_osc": 6.8564,
+            "month_osc_prev": 1.5808
         },
         {
             "code": "6690",

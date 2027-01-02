@@ -302,19 +302,6 @@
             "month_osc_prev": 1.922
         },
         {
-            "code": "1464",
-            "name": "得力",
-            "market": "上市",
-            "industry": "紡織纖維",
-            "close": 9.9,
-            "high": 9.73,
-            "change_percent": 1.75,
-            "osc": 0.0295,
-            "osc_prev": 0.0132,
-            "month_osc": -0.0718,
-            "month_osc_prev": -0.0932
-        },
-        {
             "code": "3557",
             "name": "嘉威",
             "market": "上市",
@@ -326,6 +313,19 @@
             "osc_prev": 0.1355,
             "month_osc": -0.7106,
             "month_osc_prev": -0.8051
+        },
+        {
+            "code": "1464",
+            "name": "得力",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 9.9,
+            "high": 9.73,
+            "change_percent": 1.75,
+            "osc": 0.0295,
+            "osc_prev": 0.0132,
+            "month_osc": -0.0718,
+            "month_osc_prev": -0.0932
         },
         {
             "code": "5902",
